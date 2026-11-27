@@ -1,0 +1,41 @@
+import { Routes, Route } from 'react-router-dom'
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import WhatsAppFloat from './components/WhatsAppFloat'
+import HomePage from './pages/HomePage'
+import RealEstateLead from './pages/projects/RealEstateLead'
+import MultiChannelMessaging from './pages/projects/MultiChannelMessaging'
+import MetaAdsReporting from './pages/projects/MetaAdsReporting'
+import AdMindOS from './pages/projects/AdMindOS'
+import LeadGenerationOutreach from './pages/projects/LeadGenerationOutreach'
+import NotFound from './pages/NotFound'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+  return null
+}
+
+export default function App() {
+  return (
+    <>
+      <ScrollToTop />
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/projects/real-estate-lead-response" element={<RealEstateLead />} />
+        <Route path="/projects/multi-channel-messaging" element={<MultiChannelMessaging />} />
+        <Route path="/projects/meta-ads-reporting" element={<MetaAdsReporting />} />
+        <Route path="/projects/admind-os" element={<AdMindOS />} />
+        <Route path="/projects/lead-generation-outreach" element={<LeadGenerationOutreach />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+      <Footer />
+      <WhatsAppFloat />
+    </>
+  )
+}
