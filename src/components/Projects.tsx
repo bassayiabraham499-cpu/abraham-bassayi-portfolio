@@ -19,8 +19,8 @@ const projects = [
     title: 'Smooth Reply — Multi-Channel Messaging Platform',
     description: 'Automates comment and keyword replies across Instagram, Facebook, YouTube, and Threads—featuring follow-gated offers, per-post rules, and a custom AI agent.',
     tech: ['React', 'Vite', 'APIs', 'Webhooks', 'AI Agent'],
-    image: '/assets/projects/messaging/automation-builder.png',
-    imageAlt: 'Custom Multi-Channel Messaging Platform automation builder interface',
+    image: '/assets/projects/messaging/manychat-3.png',
+    imageAlt: 'Smooth Reply Leads & Audience CRM showing leads captured across Instagram, Threads, YouTube, and Facebook',
     featured: false,
   },
   {

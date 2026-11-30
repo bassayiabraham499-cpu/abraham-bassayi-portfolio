@@ -68,8 +68,8 @@ export default function MultiChannelMessaging() {
 
             <div className="case-study__screenshot">
               <img
-                src="/assets/projects/messaging/rules-engine.png"
-                alt="Smooth Reply Rules Engine showing comment, DM, and story automation rules with keyword triggers and follow-gate badges"
+                src="/assets/projects/messaging/manychat-1.png"
+                alt="Smooth Reply Rules Engine showing comment, DM, and story automation rules with keyword triggers and Follow Required badges"
                 className="case-study__screenshot-img"
                 loading="lazy"
               />
@@ -96,13 +96,16 @@ export default function MultiChannelMessaging() {
                 <li>
                   <strong>Custom Business-Trained AI Agent:</strong> Includes an AI agent trained on the business's specific details and offers to handle follow-up conversations when the owner is inactive.
                 </li>
+                <li>
+                  <strong>Leads & Audience CRM:</strong> Tracks captured leads across Instagram, Facebook, Threads, and YouTube—storing source keywords, follower/unlock tags, interaction counts, and lead status in one searchable table.
+                </li>
               </ul>
             </div>
 
             <div className="case-study__screenshot">
               <img
-                src="/assets/projects/messaging/post-selector.png"
-                alt="Target post and reel selector with All Posts & Reels global trigger and interactive mobile preview"
+                src="/assets/projects/messaging/manychat-2.png"
+                alt="Updated Smooth Reply target post and reel selector with interactive mobile preview"
                 className="case-study__screenshot-img"
                 loading="lazy"
               />
@@ -110,8 +113,8 @@ export default function MultiChannelMessaging() {
 
             <div className="case-study__screenshot">
               <img
-                src="/assets/projects/messaging/compose-response.png"
-                alt="Compose response message screen showing Flow Direction, Public Comments Rotation, Direct Message Format, and Quick Reply Chips"
+                src="/assets/projects/messaging/manychat-3.png"
+                alt="Smooth Reply Leads & Audience CRM showing captured leads across Instagram, Threads, YouTube, and Facebook"
                 className="case-study__screenshot-img"
                 loading="lazy"
               />
