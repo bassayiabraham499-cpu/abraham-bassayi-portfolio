@@ -121,6 +121,33 @@ export default function MultiChannelMessaging() {
             </div>
 
             <div className="case-study__section">
+              <h2 className="case-study__section-title">Live Comment & DM Automation Proof</h2>
+              <p>
+                Real examples of an automated keyword comment reply followed by the follow-gated DM delivery and AI assistant conversation:
+              </p>
+              <div className="case-study__mobile-grid">
+                <div className="case-study__mobile-card">
+                  <img
+                    src="/assets/projects/messaging/comment-reply.jpg"
+                    alt="Automated public reply to a keyword comment on a post"
+                    className="case-study__mobile-img"
+                    loading="lazy"
+                  />
+                  <p className="case-study__mobile-caption">Automated public reply to a keyword comment</p>
+                </div>
+                <div className="case-study__mobile-card">
+                  <img
+                    src="/assets/projects/messaging/dm-chat.jpg"
+                    alt="Automated follow-gate check, DM offer delivery, and AI assistant answering a service question"
+                    className="case-study__mobile-img"
+                    loading="lazy"
+                  />
+                  <p className="case-study__mobile-caption">Follow-gate unlock, DM delivery, and AI assistant reply</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="case-study__section">
               <h2 className="case-study__section-title">Technologies</h2>
               <div className="case-study__tech-list">
                 {['React', 'Vite', 'JavaScript', 'APIs', 'Webhooks', 'AI Agent Integration', 'Firebase'].map(tech => (
