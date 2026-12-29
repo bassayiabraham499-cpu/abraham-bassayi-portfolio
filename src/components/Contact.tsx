@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Mail, MapPin, Globe, MessageCircle, Linkedin, Github, CheckCircle2, AlertCircle, Loader2, ExternalLink, Instagram } from 'lucide-react'
+import { Mail, MapPin, MessageCircle, CheckCircle2, AlertCircle, Loader2, ExternalLink } from 'lucide-react'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 interface FormData {
@@ -160,62 +160,6 @@ export default function Contact() {
 
               <div className="contact__detail">
                 <div className="contact__detail-icon" aria-hidden="true">
-                  <MapPin size={18} />
-                </div>
-                <div>
-                  <p className="contact__detail-label">Location</p>
-                  <p className="contact__detail-value">Cape Coast, Ghana</p>
-                </div>
-              </div>
-
-              <div className="contact__detail">
-                <div className="contact__detail-icon" aria-hidden="true">
-                  <Globe size={18} />
-                </div>
-                <div>
-                  <p className="contact__detail-label">Availability</p>
-                  <p className="contact__detail-value">Available for remote projects worldwide</p>
-                </div>
-              </div>
-
-              <div className="contact__detail">
-                <div className="contact__detail-icon" aria-hidden="true">
-                  <Linkedin size={18} />
-                </div>
-                <div>
-                  <p className="contact__detail-label">LinkedIn</p>
-                  <p className="contact__detail-value">
-                    <a
-                      href="https://www.linkedin.com/in/bassayi-abraham-56b548387"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      linkedin.com/in/bassayi-abraham
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="contact__detail">
-                <div className="contact__detail-icon" aria-hidden="true">
-                  <Github size={18} />
-                </div>
-                <div>
-                  <p className="contact__detail-label">GitHub</p>
-                  <p className="contact__detail-value">
-                    <a
-                      href="https://github.com/bassayiabraham499-cpu"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      github.com/bassayiabraham499-cpu
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="contact__detail">
-                <div className="contact__detail-icon" aria-hidden="true">
                   <ExternalLink size={18} />
                 </div>
                 <div>
@@ -234,37 +178,11 @@ export default function Contact() {
 
               <div className="contact__detail">
                 <div className="contact__detail-icon" aria-hidden="true">
-                  <ExternalLink size={18} />
+                  <MapPin size={18} />
                 </div>
                 <div>
-                  <p className="contact__detail-label">X (Twitter)</p>
-                  <p className="contact__detail-value">
-                    <a
-                      href="https://x.com/ab_automate?s=11"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      @ab_automate
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="contact__detail">
-                <div className="contact__detail-icon" aria-hidden="true">
-                  <Instagram size={18} />
-                </div>
-                <div>
-                  <p className="contact__detail-label">Instagram</p>
-                  <p className="contact__detail-value">
-                    <a
-                      href="https://www.instagram.com/bassayi_automations?evlk=MW9ncHI1dXk5OHFsdQ%3D%3D&utm_source=qr"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      @bassayi_automations
-                    </a>
-                  </p>
+                  <p className="contact__detail-label">Location &amp; Availability</p>
+                  <p className="contact__detail-value">Cape Coast, Ghana · Available remotely worldwide</p>
                 </div>
               </div>
             </div>
