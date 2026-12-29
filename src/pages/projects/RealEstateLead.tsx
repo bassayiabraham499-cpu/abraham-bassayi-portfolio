@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, ChevronRight } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
+import BackToProjectsButton from '../../components/BackToProjectsButton'
 
 export default function RealEstateLead() {
   useEffect(() => {
@@ -68,9 +69,7 @@ export default function RealEstateLead() {
         <div className="container">
           <div className="case-study__content">
             <div style={{ marginBottom: '2rem' }}>
-              <Link to="/#projects" className="btn btn--ghost">
-                <ArrowLeft size={16} /> Back to Selected Work
-              </Link>
+              <BackToProjectsButton />
             </div>
 
             <div className="case-study__section">

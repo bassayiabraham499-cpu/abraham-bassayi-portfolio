@@ -114,7 +114,33 @@ void n8nSystems
 
 export default function Projects() {
   const { ref, isVisible } = useScrollReveal()
-  const [showAll, setShowAll] = useState(false)
+  const [showAll, setShowAll] = useState(() => {
+    try {
+      return sessionStorage.getItem('portfolio_show_all_projects') === 'true'
+    } catch {
+      return false
+    }
+  })
+
+  const saveScrollPosition = () => {
+    try {
+      sessionStorage.setItem('portfolio_home_scroll', String(window.scrollY))
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  const toggleShowAll = () => {
+    setShowAll(prev => {
+      const next = !prev
+      try {
+        sessionStorage.setItem('portfolio_show_all_projects', String(next))
+      } catch {
+        // Ignore storage errors
+      }
+      return next
+    })
+  }
 
   return (
     <section className="section" id="projects">
@@ -154,7 +180,11 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <Link to={`/projects/${project.slug}`} className="project-card__link">
+                <Link
+                  to={`/projects/${project.slug}`}
+                  className="project-card__link"
+                  onClick={saveScrollPosition}
+                >
                   View Case Study <ArrowRight size={16} />
                 </Link>
               </div>
@@ -173,7 +203,7 @@ export default function Projects() {
             <button
               type="button"
               className="btn btn--outline"
-              onClick={() => setShowAll(prev => !prev)}
+              onClick={toggleShowAll}
               aria-expanded={showAll}
               aria-controls="more-projects-grid"
             >
@@ -209,7 +239,11 @@ export default function Projects() {
                           <span key={t} className="project-card__tech-tag">{t}</span>
                         ))}
                       </div>
-                      <Link to={`/projects/${system.slug}`} className="project-card__link">
+                      <Link
+                        to={`/projects/${system.slug}`}
+                        className="project-card__link"
+                        onClick={saveScrollPosition}
+                      >
                         View Case Study <ArrowRight size={16} />
                       </Link>
                     </div>

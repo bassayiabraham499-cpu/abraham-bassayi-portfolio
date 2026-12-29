@@ -1,6 +1,5 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
 import { useEffect } from 'react'
-import { useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import WhatsAppFloat from './components/WhatsAppFloat'
@@ -14,18 +13,36 @@ import N8nSystemCaseStudy from './pages/projects/N8nSystemCaseStudy'
 import { n8nSystems } from './data/n8nSystems'
 import NotFound from './pages/NotFound'
 
-function ScrollToTop() {
-  const { pathname } = useLocation()
+function ScrollManager() {
+  const { pathname, hash } = useLocation()
+  const navigationType = useNavigationType()
+
   useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
+    if (pathname === '/' && navigationType === 'POP' && !hash) {
+      const saved = sessionStorage.getItem('portfolio_home_scroll')
+      if (saved !== null) {
+        const y = Number(saved)
+        requestAnimationFrame(() => {
+          setTimeout(() => {
+            window.scrollTo({ top: y, behavior: 'auto' })
+          }, 40)
+        })
+        return
+      }
+    }
+
+    if (!hash) {
+      window.scrollTo(0, 0)
+    }
+  }, [pathname, hash, navigationType])
+
   return null
 }
 
 export default function App() {
   return (
     <>
-      <ScrollToTop />
+      <ScrollManager />
       <Navbar />
       <Routes>
         <Route path="/" element={<HomePage />} />

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, ChevronRight } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
+import BackToProjectsButton from '../../components/BackToProjectsButton'
 import { n8nSystems } from '../../data/n8nSystems'
 import NotFound from '../NotFound'
 
@@ -79,9 +80,7 @@ export default function N8nSystemCaseStudy({ slug }: Props) {
         <div className="container">
           <div className="case-study__content">
             <div style={{ marginBottom: '2rem' }}>
-              <Link to="/#n8n-systems" className="btn btn--ghost">
-                <ArrowLeft size={16} /> Back to Production n8n Systems
-              </Link>
+              <BackToProjectsButton />
             </div>
 
             <div className="case-study__section">
