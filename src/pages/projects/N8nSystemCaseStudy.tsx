@@ -32,15 +32,15 @@ export default function N8nSystemCaseStudy({ slug }: Props) {
                 <ChevronRight size={14} aria-hidden="true" />
                 <Link to="/#projects">Projects</Link>
                 <ChevronRight size={14} aria-hidden="true" />
-                <span style={{ color: '#CBD5E1' }}>{system.code}</span>
+                <span style={{ color: '#CBD5E1' }}>{system.breadcrumbLabel}</span>
               </div>
               <p className="case-study__category">{system.category}</p>
               <h1 className="case-study__title">{system.title}</h1>
               <p className="case-study__summary">{system.shortDescription}</p>
               <div className="case-study__meta">
                 <div className="case-study__meta-item">
-                  <span className="case-study__meta-label">System</span>
-                  <span className="case-study__meta-value">{system.code}</span>
+                  <span className="case-study__meta-label">Category</span>
+                  <span className="case-study__meta-value">{system.metaCategory}</span>
                 </div>
                 <div className="case-study__meta-item">
                   <span className="case-study__meta-label">Type</span>

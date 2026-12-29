@@ -1,6 +1,7 @@
 export interface N8nSystem {
   slug: string
-  code: string
+  breadcrumbLabel: string
+  metaCategory: string
   category: string
   title: string
   shortDescription: string
@@ -19,7 +20,8 @@ export interface N8nSystem {
 export const n8nSystems: N8nSystem[] = [
   {
     slug: 'whatsapp-sales-checkout',
-    code: 'WF-1',
+    breadcrumbLabel: 'WhatsApp AI Sales & Checkout',
+    metaCategory: 'Sales Automation',
     category: 'WhatsApp AI · E-Commerce · Payments',
     title: '24/7 WhatsApp AI Sales Assistant & Automated Checkout',
     shortDescription:
@@ -87,7 +89,8 @@ export const n8nSystems: N8nSystem[] = [
   },
   {
     slug: 'bank-transfer-verifier',
-    code: 'WF-2',
+    breadcrumbLabel: 'Bank Transfer Verifier',
+    metaCategory: 'Fraud Prevention',
     category: 'AI Vision · Fraud Prevention · Finance',
     title: 'Automated Bank Transfer & Receipt Fraud Verifier',
     shortDescription:
@@ -150,7 +153,8 @@ export const n8nSystems: N8nSystem[] = [
   },
   {
     slug: 'appointment-booking-system',
-    code: 'WF-3',
+    breadcrumbLabel: 'Appointment Booking & Deposits',
+    metaCategory: 'Booking Automation',
     category: 'Booking Automation · Calendar Sync · Deposits',
     title: 'WhatsApp Appointment Booking & Commitment Deposit System',
     shortDescription:
@@ -213,7 +217,8 @@ export const n8nSystems: N8nSystem[] = [
   },
   {
     slug: 'instagram-whatsapp-funnel',
-    code: 'WF-4',
+    breadcrumbLabel: 'Instagram-to-WhatsApp Funnel',
+    metaCategory: 'Social Automation',
     category: 'Meta Graph API · Lead Capture · WhatsApp',
     title: 'Self-Hosted Instagram Comment-to-WhatsApp Lead Funnel',
     shortDescription:
@@ -277,7 +282,8 @@ export const n8nSystems: N8nSystem[] = [
   },
   {
     slug: 'invoice-chaser-receipts',
-    code: 'WF-5',
+    breadcrumbLabel: 'Invoice Chaser & PDF Receipts',
+    metaCategory: 'Billing Automation',
     category: 'Billing Automation · PDF Generation · Email & WhatsApp',
     title: 'Automated Invoice Chaser & Instant PDF Receipt Generator',
     shortDescription:
@@ -339,7 +345,8 @@ export const n8nSystems: N8nSystem[] = [
   },
   {
     slug: 'automated-quoting-pdf',
-    code: 'WF-6',
+    breadcrumbLabel: 'Instant Quotation & PDF Proposal',
+    metaCategory: 'Quoting Automation',
     category: 'Quoting Automation · PDF Proposals · WhatsApp',
     title: 'WhatsApp Instant Quotation & PDF Proposal Generator',
     shortDescription:
