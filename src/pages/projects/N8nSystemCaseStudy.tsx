@@ -25,29 +25,52 @@ export default function N8nSystemCaseStudy({ slug }: Props) {
     <main className="case-study">
       <section className="case-study__hero">
         <div className="container">
-          <div className="case-study__breadcrumb">
-            <Link to="/">Home</Link>
-            <ChevronRight size={14} aria-hidden="true" />
-            <Link to="/#projects">Projects</Link>
-            <ChevronRight size={14} aria-hidden="true" />
-            <span style={{ color: '#CBD5E1' }}>{system.code}</span>
-          </div>
-          <p className="case-study__category">{system.category}</p>
-          <h1 className="case-study__title">{system.title}</h1>
-          <p className="case-study__summary">{system.shortDescription}</p>
-          <div className="case-study__meta">
-            <div className="case-study__meta-item">
-              <span className="case-study__meta-label">System</span>
-              <span className="case-study__meta-value">{system.code}</span>
+          <div className={`case-study__hero-grid${system.demoVideo ? ' case-study__hero-grid--with-video' : ''}`}>
+            <div>
+              <div className="case-study__breadcrumb">
+                <Link to="/">Home</Link>
+                <ChevronRight size={14} aria-hidden="true" />
+                <Link to="/#projects">Projects</Link>
+                <ChevronRight size={14} aria-hidden="true" />
+                <span style={{ color: '#CBD5E1' }}>{system.code}</span>
+              </div>
+              <p className="case-study__category">{system.category}</p>
+              <h1 className="case-study__title">{system.title}</h1>
+              <p className="case-study__summary">{system.shortDescription}</p>
+              <div className="case-study__meta">
+                <div className="case-study__meta-item">
+                  <span className="case-study__meta-label">System</span>
+                  <span className="case-study__meta-value">{system.code}</span>
+                </div>
+                <div className="case-study__meta-item">
+                  <span className="case-study__meta-label">Type</span>
+                  <span className="case-study__meta-value">Independent Project</span>
+                </div>
+                <div className="case-study__meta-item">
+                  <span className="case-study__meta-label">Stack</span>
+                  <span className="case-study__meta-value">{system.stackLabel}</span>
+                </div>
+              </div>
             </div>
-            <div className="case-study__meta-item">
-              <span className="case-study__meta-label">Type</span>
-              <span className="case-study__meta-value">Independent Project</span>
-            </div>
-            <div className="case-study__meta-item">
-              <span className="case-study__meta-label">Stack</span>
-              <span className="case-study__meta-value">{system.stackLabel}</span>
-            </div>
+
+            {system.demoVideo && (
+              <div className="case-study__hero-video-wrap">
+                <video
+                  className="case-study__hero-video"
+                  autoPlay
+                  muted
+                  loop
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={system.cardImage}
+                  aria-label={`${system.title} demo video`}
+                >
+                  <source src={system.demoVideo} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            )}
           </div>
         </div>
       </section>
