@@ -16,6 +16,7 @@ dist-ssr
 
 # Raw source assets (processed assets live in public/assets/)
 portfolio ncessary files/
+upwork-proposal-attachments/
 
 # Editor directories and files
 .vscode/*

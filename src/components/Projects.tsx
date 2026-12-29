@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { useScrollReveal } from '../hooks/useScrollReveal'
+import { n8nSystems } from '../data/n8nSystems'
 
 const projects = [
   {
@@ -102,6 +103,49 @@ export default function Projects() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="n8n-section" id="n8n-systems">
+          <div className="n8n-section__header">
+            <p className="section-label">Automation Library</p>
+            <h3 className="n8n-section__title">Production n8n Systems</h3>
+            <p className="n8n-section__subtitle">
+              Six end-to-end n8n workflows built with PostgreSQL idempotency, strict pricing guards, and automated error alerts.
+            </p>
+          </div>
+
+          <div className="n8n-grid">
+            {n8nSystems.map(system => (
+              <article key={system.slug} className="n8n-card">
+                <div className="n8n-card__media">
+                  <img
+                    src={system.cardImage}
+                    alt={system.cardImageAlt}
+                    className="n8n-card__img"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="n8n-card__body">
+                  <div className="n8n-card__meta">
+                    <span className="n8n-card__category">{system.category}</span>
+                    <span className="n8n-card__code">{system.code}</span>
+                  </div>
+                  <h4 className="n8n-card__title">{system.title}</h4>
+                  <p className="n8n-card__desc">{system.shortDescription}</p>
+                  <div className="n8n-card__footer">
+                    <div className="project-card__tech" style={{ marginBottom: '1rem' }}>
+                      {system.tech.slice(0, 4).map(t => (
+                        <span key={t} className="project-card__tech-tag">{t}</span>
+                      ))}
+                    </div>
+                    <Link to={`/projects/${system.slug}`} className="project-card__link">
+                      View Case Study <ArrowRight size={16} />
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>

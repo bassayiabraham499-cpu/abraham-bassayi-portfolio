@@ -1012,6 +1012,123 @@ h1, h2, h3, h4, h5, h6 {
   gap: 0.65rem;
 }
 
+/* --- Tier 2: Production n8n Systems Grid --- */
+.n8n-section {
+  margin-top: 4.5rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.n8n-section__header {
+  margin-bottom: 2rem;
+}
+
+.n8n-section__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: 0.5rem;
+}
+
+.n8n-section__subtitle {
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  max-width: 600px;
+}
+
+.n8n-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.n8n-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-base);
+}
+
+.n8n-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #CBD5E1;
+}
+
+.n8n-card__media {
+  background-color: var(--color-navy);
+  height: 200px;
+  padding: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.n8n-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+.n8n-card__body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.n8n-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.n8n-card__category {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-blue);
+}
+
+.n8n-card__code {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--color-emerald);
+  background-color: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 0.15rem 0.5rem;
+  border-radius: 100px;
+}
+
+.n8n-card__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: 0.625rem;
+}
+
+.n8n-card__desc {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  margin-bottom: 1.25rem;
+}
+
+.n8n-card__footer {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .n8n-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 768px) {
   .project-card {
     grid-template-columns: 1fr;

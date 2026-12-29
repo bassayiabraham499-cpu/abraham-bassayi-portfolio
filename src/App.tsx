@@ -10,6 +10,8 @@ import MultiChannelMessaging from './pages/projects/MultiChannelMessaging'
 import MetaAdsReporting from './pages/projects/MetaAdsReporting'
 import AdMindOS from './pages/projects/AdMindOS'
 import LeadGenerationOutreach from './pages/projects/LeadGenerationOutreach'
+import N8nSystemCaseStudy from './pages/projects/N8nSystemCaseStudy'
+import { n8nSystems } from './data/n8nSystems'
 import NotFound from './pages/NotFound'
 
 function ScrollToTop() {
@@ -32,6 +34,13 @@ export default function App() {
         <Route path="/projects/meta-ads-reporting" element={<MetaAdsReporting />} />
         <Route path="/projects/admind-os" element={<AdMindOS />} />
         <Route path="/projects/lead-generation-outreach" element={<LeadGenerationOutreach />} />
+        {n8nSystems.map(system => (
+          <Route
+            key={system.slug}
+            path={`/projects/${system.slug}`}
+            element={<N8nSystemCaseStudy slug={system.slug} />}
+          />
+        ))}
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
