@@ -1,33 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace https://your-domain.com with your actual domain before deployment -->
   <url>
-    <loc>https://your-domain.com/</loc>
+    <loc>https://abrahambassayi.online/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/projects/real-estate-lead-response</loc>
+    <loc>https://abrahambassayi.online/projects/real-estate-lead-response</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/projects/multi-channel-messaging</loc>
+    <loc>https://abrahambassayi.online/projects/multi-channel-messaging</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/projects/meta-ads-reporting</loc>
+    <loc>https://abrahambassayi.online/projects/meta-ads-reporting</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/projects/admind-os</loc>
+    <loc>https://abrahambassayi.online/projects/admind-os</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/projects/lead-generation-outreach</loc>
+    <loc>https://abrahambassayi.online/projects/lead-generation-outreach</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
