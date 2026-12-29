@@ -6,20 +6,20 @@ const categories = [
     items: ['n8n', 'Make.com'],
   },
   {
-    title: 'Programming & Development',
-    items: ['JavaScript', 'React', 'Vite'],
+    title: 'Development',
+    items: ['JavaScript', 'React', 'Vite', 'Chrome Extensions'],
   },
   {
-    title: 'Backend & Data',
-    items: ['Firebase', 'Firestore', 'Airtable'],
+    title: 'Databases & Cloud',
+    items: ['PostgreSQL', 'Supabase', 'Firebase / Firestore', 'Airtable', 'Cloudflare Workers'],
   },
   {
     title: 'Integrations',
-    items: ['APIs', 'Webhooks', 'WhatsApp Integrations', 'Email Integrations'],
+    items: ['REST APIs & Webhooks', 'WhatsApp Cloud API', 'Meta Graph API', 'Google Workspace', 'Payment Webhooks'],
   },
   {
     title: 'AI',
-    items: ['Gemini', 'AI Model Integrations', 'AI Agents & Workflow Integrations'],
+    items: ['Gemini & Gemini Vision', 'OpenAI / Claude', 'Voice Note Transcription', 'AI Agents & Guardrails'],
   },
 ]
 

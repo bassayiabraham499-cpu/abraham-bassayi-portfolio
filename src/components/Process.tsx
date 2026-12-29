@@ -4,22 +4,22 @@ const steps = [
   {
     number: '01',
     title: 'Understand',
-    text: 'I first understand your current process, identify the challenges and establish what the system needs to achieve.',
+    text: 'I map your current workflow, spot where leads or hours are slipping away, and define clear goals before writing any logic.',
   },
   {
     number: '02',
-    title: 'Plan',
-    text: 'I map out the workflow, identify the required integrations and choose an appropriate technical approach.',
+    title: 'Design With Guardrails',
+    text: 'I separate AI conversation from strict code rules so prices, stock, and calendar slots are never guessed or double booked.',
   },
   {
     number: '03',
-    title: 'Build',
-    text: 'I develop the automation or software solution around the requirements, integrating the necessary tools and services.',
+    title: 'Build & Connect',
+    text: 'I integrate your forms, WhatsApp, CRM, calendar, and payment links with duplicate protection and clean human handover.',
   },
   {
     number: '04',
-    title: 'Test & Deliver',
-    text: 'I test the workflow, handle errors and refine the system before delivery.',
+    title: 'Test & Monitor',
+    text: 'I test real edge cases, add automated error alerts so nothing fails silently, and hand over clear documentation.',
   },
 ]
 
@@ -32,10 +32,10 @@ export default function Process() {
         <div ref={ref} className={`text-center mx-auto fade-up${isVisible ? ' is-visible' : ''}`}>
           <p className="section-label" style={{ textAlign: 'center' }}>How I Work</p>
           <h2 className="section-heading mx-auto" style={{ textAlign: 'center', maxWidth: '580px' }}>
-            From Business Problem to Working System
+            From Business Bottleneck to Reliable System
           </h2>
           <p className="section-subheading mx-auto" style={{ textAlign: 'center', maxWidth: '560px' }}>
-            A straightforward process focused on understanding your needs and delivering a practical solution.
+            Built for daily reliability, with strict data checks, error alerts, and human handover where it matters.
           </p>
         </div>
 

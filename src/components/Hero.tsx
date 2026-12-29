@@ -53,16 +53,15 @@ export default function Hero() {
         <div className="hero__content">
           <div className="hero__badge">
             <span className="hero__badge-dot" aria-hidden="true" />
-            Available for Projects
+            AI Automation & Business Systems Developer
           </div>
 
           <h1 className="hero__heading">
-            Stop Losing Leads to <em>Slow Responses</em> and Poor Follow-Ups.
+            Stop Losing Leads to <em>Slow Responses</em> and Manual Busywork.
           </h1>
 
           <p className="hero__description">
-            I build intelligent lead management systems that help businesses capture enquiries,
-            respond to potential customers, organize customer information and automate follow-ups.
+            I build practical AI assistants, WhatsApp workflows, and custom business systems that capture enquiries, automate bookings and payments, and replace hours of repetitive manual work.
           </p>
 
           <div className="hero__actions">

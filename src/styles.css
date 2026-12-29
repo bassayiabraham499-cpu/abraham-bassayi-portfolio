@@ -1014,9 +1014,17 @@ h1, h2, h3, h4, h5, h6 {
 
 /* --- Tier 2: Production n8n Systems Grid --- */
 .n8n-section {
-  margin-top: 4.5rem;
-  padding-top: 3.5rem;
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
   border-top: 1px solid var(--color-border);
+}
+
+.n8n-section__toggle-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
 .n8n-section__header {
@@ -1037,6 +1045,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .n8n-grid {
+  margin-top: 2rem;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
