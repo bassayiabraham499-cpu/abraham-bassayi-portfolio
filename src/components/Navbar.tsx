@@ -72,15 +72,24 @@ export default function Navbar() {
             </Link>
           </div>
 
-          <button
-            className="nav__mobile-toggle"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-menu"
-            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
-          >
-            {mobileOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          <div className="nav__mobile-actions">
+            <Link
+              to="/#contact"
+              className="btn btn--primary nav__cta-mobile"
+              onClick={(e) => handleNavClick(e, '/#contact')}
+            >
+              Book a Call
+            </Link>
+            <button
+              className="nav__mobile-toggle"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
+              aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            >
+              {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </nav>
 

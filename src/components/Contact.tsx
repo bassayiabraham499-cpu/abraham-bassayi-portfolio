@@ -125,10 +125,10 @@ export default function Contact() {
             <p className="section-label">Get in Touch</p>
             <h2 className="section-heading">Have a Business Process You Want to Improve?</h2>
             <p className="contact__info-text">
-              Book a quick 15-minute discovery call on the right, or switch to Send a Message to share what you're trying to automate.
+              Book a quick 15-minute discovery call, or switch to Send a Message to share what you're trying to automate.
             </p>
 
-            <div className="contact__details">
+            <div className="contact__details contact__details--desktop">
               <div className="contact__detail">
                 <div className="contact__detail-icon" aria-hidden="true">
                   <Mail size={18} />
@@ -420,6 +420,43 @@ export default function Contact() {
                 </button>
               </form>
             )}
+          </div>
+
+          <div className="contact__mobile-links" aria-label="Direct contact channels">
+            <div className="contact__mobile-grid">
+              <a href="mailto:bassayiabraham@gmail.com" className="contact__mobile-item">
+                <span className="contact__detail-icon" aria-hidden="true">
+                  <Mail size={18} />
+                </span>
+                <span>Email</span>
+              </a>
+              <a
+                href="https://wa.me/233509716156?text=Hello%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20connect."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact__mobile-item"
+              >
+                <span className="contact__detail-icon" aria-hidden="true">
+                  <MessageCircle size={18} />
+                </span>
+                <span>WhatsApp</span>
+              </a>
+              <a
+                href="https://upwork.com/freelancers/~01c5bd92e3d4fb3c2b?mp_source=share&viewMode=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact__mobile-item"
+              >
+                <span className="contact__detail-icon" aria-hidden="true">
+                  <ExternalLink size={18} />
+                </span>
+                <span>Upwork</span>
+              </a>
+            </div>
+            <p className="contact__mobile-location">
+              <MapPin size={14} />
+              Cape Coast, Ghana · Available remotely worldwide
+            </p>
           </div>
         </div>
       </div>
