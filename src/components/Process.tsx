@@ -27,7 +27,7 @@ export default function Process() {
   const { ref, isVisible } = useScrollReveal()
 
   return (
-    <section className="section section--white" id="process">
+    <section className="section" id="process">
       <div className="container">
         <div ref={ref} className={`text-center mx-auto fade-up${isVisible ? ' is-visible' : ''}`}>
           <p className="section-label" style={{ textAlign: 'center' }}>How I Work</p>

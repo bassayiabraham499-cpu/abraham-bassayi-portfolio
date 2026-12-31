@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Mail, MapPin, MessageCircle, CheckCircle2, AlertCircle, Loader2, ExternalLink } from 'lucide-react'
+import { Mail, MapPin, MessageCircle, CheckCircle2, AlertCircle, Loader2, ExternalLink, Calendar, Send } from 'lucide-react'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 interface FormData {
@@ -21,6 +21,7 @@ interface FormErrors {
 
 export default function Contact() {
   const { ref, isVisible } = useScrollReveal()
+  const [activeTab, setActiveTab] = useState<'book' | 'message'>('book')
 
   const [formData, setFormData] = useState<FormData>({
     fullName: '',
@@ -117,14 +118,14 @@ export default function Contact() {
   }
 
   return (
-    <section className="section section--white" id="contact">
+    <section className="section" id="contact">
       <div className="container">
         <div ref={ref} className={`contact__container fade-up${isVisible ? ' is-visible' : ''}`}>
           <div className="contact__info">
             <p className="section-label">Get in Touch</p>
             <h2 className="section-heading">Have a Business Process You Want to Improve?</h2>
             <p className="contact__info-text">
-              Tell me what you're trying to automate, what challenges you're experiencing or what system you want to build. I'll review your requirements and we can discuss a suitable approach.
+              Book a quick 15-minute discovery call on the right, or switch to Send a Message to share what you're trying to automate.
             </p>
 
             <div className="contact__details">
@@ -189,7 +190,40 @@ export default function Contact() {
           </div>
 
           <div className="contact__form-wrapper">
-            {status === 'success' ? (
+            <div className="contact__tabs" role="tablist" aria-label="Contact options">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'book'}
+                className={`contact__tab${activeTab === 'book' ? ' is-active' : ''}`}
+                onClick={() => setActiveTab('book')}
+              >
+                <Calendar size={16} />
+                Book a Call
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'message'}
+                className={`contact__tab${activeTab === 'message' ? ' is-active' : ''}`}
+                onClick={() => setActiveTab('message')}
+              >
+                <Send size={16} />
+                Send a Message
+              </button>
+            </div>
+
+            {activeTab === 'book' ? (
+              <div className="contact__calendar-embed" role="tabpanel" aria-label="Book a 15-minute discovery call">
+                <iframe
+                  src="https://api.leadconnectorhq.com/widget/booking/xcU6pQAY3z0PV1ZTrs1a"
+                  title="Book a 15-Min Discovery Call"
+                  allow="payment"
+                  className="contact__calendar-frame"
+                  id="xcU6pQAY3z0PV1ZTrs1a_1798740810177"
+                />
+              </div>
+            ) : status === 'success' ? (
               <div className="form__success" role="status">
                 <div className="form__success-icon">
                   <CheckCircle2 size={28} />

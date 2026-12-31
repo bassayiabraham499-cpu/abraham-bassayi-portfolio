@@ -20,7 +20,7 @@ const flowSteps = [
   {
     icon: MessageSquare,
     tone: 'emerald',
-    title: 'Instant WhatsApp AI Reply',
+    title: 'Instant AI Reply',
     detail: 'Answers questions · Shares pricing & details',
     status: 'Replied',
   },
@@ -61,7 +61,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero__description">
-            I build practical AI assistants, WhatsApp workflows, and custom business systems that capture enquiries, automate bookings and payments, and replace hours of repetitive manual work.
+            I build practical AI assistants, n8n workflows, and custom business systems that capture enquiries, automate bookings and payments, and replace hours of repetitive manual work.
           </p>
 
           <div className="hero__actions">

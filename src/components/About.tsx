@@ -18,7 +18,7 @@ export default function About() {
 
           <div className="about__content">
             <p className="section-label">About</p>
-            <h2 className="section-heading">A Little About Me</h2>
+            <h2 className="section-heading">Built for Reliability, Not Hype</h2>
 
             <p className="about__text">
               I'm Abraham Bassayi, an AI Automation & Business Systems Developer based in Cape Coast, Ghana, working remotely with businesses worldwide. I combine automation platforms, APIs, AI integrations, and modern web development to reduce repetitive work and improve how businesses handle customer enquiries.

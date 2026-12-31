@@ -29,8 +29,8 @@ export default function Footer() {
             <p className="footer__heading">Navigation</p>
             <div className="footer__links">
               <Link to="/" className="footer__link">Home</Link>
-              <Link to="/#services" className="footer__link" onClick={(e) => handleNavClick(e, '/#services')}>Services</Link>
               <Link to="/#projects" className="footer__link" onClick={(e) => handleNavClick(e, '/#projects')}>Projects</Link>
+              <Link to="/#services" className="footer__link" onClick={(e) => handleNavClick(e, '/#services')}>Services</Link>
               <Link to="/#about" className="footer__link" onClick={(e) => handleNavClick(e, '/#about')}>About</Link>
               <Link to="/#contact" className="footer__link" onClick={(e) => handleNavClick(e, '/#contact')}>Contact</Link>
             </div>

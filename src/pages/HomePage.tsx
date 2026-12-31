@@ -1,13 +1,10 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import Hero from '../components/Hero'
-import Problems from '../components/Problems'
-import Services from '../components/Services'
 import Projects from '../components/Projects'
+import Services from '../components/Services'
 import Process from '../components/Process'
-import TechStack from '../components/TechStack'
 import About from '../components/About'
-import FAQ from '../components/FAQ'
 import Contact from '../components/Contact'
 
 export default function HomePage() {
@@ -32,13 +29,10 @@ export default function HomePage() {
   return (
     <main>
       <Hero />
-      <Problems />
-      <Services />
       <Projects />
+      <Services />
       <Process />
-      <TechStack />
       <About />
-      <FAQ />
       <Contact />
     </main>
   )

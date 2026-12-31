@@ -2,7 +2,6 @@ import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
 import { useEffect } from 'react'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import WhatsAppFloat from './components/WhatsAppFloat'
 import HomePage from './pages/HomePage'
 import RealEstateLead from './pages/projects/RealEstateLead'
 import MultiChannelMessaging from './pages/projects/MultiChannelMessaging'
@@ -61,7 +60,6 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
-      <WhatsAppFloat />
     </>
   )
 }

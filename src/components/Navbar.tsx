@@ -4,8 +4,8 @@ import { Menu, X, ArrowRight } from 'lucide-react'
 
 const navLinks = [
   { label: 'Home', href: '/' },
-  { label: 'Services', href: '/#services' },
   { label: 'Projects', href: '/#projects' },
+  { label: 'Services', href: '/#services' },
   { label: 'About', href: '/#about' },
   { label: 'Contact', href: '/#contact' },
 ]
@@ -44,43 +44,45 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="nav" role="navigation" aria-label="Main navigation">
-      <div className="nav__container">
-        <Link to="/" className="nav__brand" aria-label="Abraham Bassayi — Home">
-          <span className="nav__brand-icon" aria-hidden="true">AB</span>
-          Abraham Bassayi
-        </Link>
-
-        <div className="nav__links">
-          {navLinks.map(link => (
-            <Link
-              key={link.label}
-              to={link.href}
-              className={`nav__link${location.pathname === link.href ? ' nav__link--active' : ''}`}
-              onClick={(e) => handleNavClick(e, link.href)}
-            >
-              {link.label}
-            </Link>
-          ))}
-          <Link
-            to="/#contact"
-            className="btn btn--primary nav__cta nav__cta-desktop"
-            onClick={(e) => handleNavClick(e, '/#contact')}
-          >
-            Discuss a Project <ArrowRight size={16} />
+    <>
+      <nav className="nav" role="navigation" aria-label="Main navigation">
+        <div className="nav__container">
+          <Link to="/" className="nav__brand" aria-label="Abraham Bassayi — Home">
+            <span className="nav__brand-icon" aria-hidden="true">AB</span>
+            Abraham Bassayi
           </Link>
-        </div>
 
-        <button
-          className="nav__mobile-toggle"
-          onClick={() => setMobileOpen(!mobileOpen)}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-menu"
-          aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
-        >
-          {mobileOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-      </div>
+          <div className="nav__links">
+            {navLinks.map(link => (
+              <Link
+                key={link.label}
+                to={link.href}
+                className={`nav__link${location.pathname === link.href ? ' nav__link--active' : ''}`}
+                onClick={(e) => handleNavClick(e, link.href)}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <Link
+              to="/#contact"
+              className="btn btn--primary nav__cta nav__cta-desktop"
+              onClick={(e) => handleNavClick(e, '/#contact')}
+            >
+              Discuss a Project <ArrowRight size={16} />
+            </Link>
+          </div>
+
+          <button
+            className="nav__mobile-toggle"
+            onClick={() => setMobileOpen(!mobileOpen)}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-menu"
+            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+          >
+            {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
+      </nav>
 
       <div
         id="mobile-menu"
@@ -106,6 +108,6 @@ export default function Navbar() {
           Discuss a Project <ArrowRight size={16} />
         </Link>
       </div>
-    </nav>
+    </>
   )
 }

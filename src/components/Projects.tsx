@@ -147,7 +147,7 @@ export default function Projects() {
       <div className="container">
         <div ref={ref} className={`fade-up${isVisible ? ' is-visible' : ''}`}>
           <p className="section-label">Portfolio</p>
-          <h2 className="section-heading">Selected Work</h2>
+          <h2 className="section-heading">Production Systems Built for Real Businesses</h2>
           <p className="section-subheading">
             Practical systems built to capture more leads, eliminate repetitive manual work, and replace expensive monthly tools.
           </p>
