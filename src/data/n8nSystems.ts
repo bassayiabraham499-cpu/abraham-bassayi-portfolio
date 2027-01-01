@@ -28,7 +28,7 @@ export const n8nSystems: N8nSystem[] = [
       'Turns WhatsApp product enquiries into paid orders 24/7 with voice note support, local delivery pricing, payment checkout links, stock updates, and 30-minute cart recovery.',
     cardImage: '/assets/projects/wf1/whatsapp.png',
     cardImageAlt: 'WhatsApp AI sales assistant answering product questions and sending a checkout link',
-    demoVideo: 'https://ik.imagekit.io/abbasyl123/videos%20optional%20/1.mp4',
+    demoVideo: 'https://www.youtube.com/embed/V9ZM-sN9LeY?rel=0',
     stackLabel: 'n8n · WhatsApp API · PostgreSQL · Payment Gateway',
     overview:
       'Built for businesses selling directly through WhatsApp chat. Instead of losing after-hours buyers or manually checking stock and delivery rates, the system answers product questions, calculates delivery fees, generates payment links, updates inventory on payment, and nudges unpaid carts.',
@@ -161,7 +161,7 @@ export const n8nSystems: N8nSystem[] = [
       'Checks live Google Calendar availability, locks chosen slots for 30 minutes to prevent double booking, collects booking deposits, and sends 24h and 2h reminders.',
     cardImage: '/assets/projects/wf3/whatsapp.png',
     cardImageAlt: 'WhatsApp appointment booking conversation showing available time slots',
-    demoVideo: 'https://ik.imagekit.io/abbasyl123/videos%20optional%20/3.mp4',
+    demoVideo: 'https://www.youtube.com/embed/l2HDNbLYtGA?rel=0',
     stackLabel: 'n8n · Google Calendar · PostgreSQL · WhatsApp API',
     overview:
       'Designed for clinics, salons, and service businesses tired of back-and-forth scheduling, double bookings, and client no-shows. Customers pick open slots directly in WhatsApp, pay a commitment deposit to lock their time, and receive automated reminders.',
@@ -225,7 +225,7 @@ export const n8nSystems: N8nSystem[] = [
       'Monitors Instagram comments for trigger keywords, replies publicly, sends an instant DM with a WhatsApp handoff link, and qualifies DM replies into Google Sheets.',
     cardImage: '/assets/projects/wf4/insta-2.png',
     cardImageAlt: 'Instagram DM automation sending a pre-filled WhatsApp link after a comment trigger',
-    demoVideo: 'https://ik.imagekit.io/abbasyl123/videos%20optional%20/4.mp4',
+    demoVideo: 'https://www.youtube.com/embed/PH-20jMLc_M?rel=0',
     stackLabel: 'n8n · Meta Graph API · PostgreSQL · Gemini AI',
     overview:
       'A self-hosted Instagram-to-WhatsApp lead funnel built in n8n so businesses can capture post and Reel enquiries automatically without paying recurring monthly SaaS fees. Keyword comments trigger an immediate DM with a pre-filled WhatsApp link, followed by AI qualification for users who reply in DMs.',
@@ -290,7 +290,7 @@ export const n8nSystems: N8nSystem[] = [
       'Runs a 5-stage overdue reminder schedule via WhatsApp and email, checks live balances before sending, and delivers branded Google Docs PDF receipts upon payment.',
     cardImage: '/assets/projects/wf5/gmail-paid.jpg',
     cardImageAlt: 'Automated paid invoice confirmation email with branded PDF receipt attachment',
-    demoVideo: 'https://ik.imagekit.io/abbasyl123/videos%20optional%20/5.mp4',
+    demoVideo: 'https://www.youtube.com/embed/m4HCWZNM06U?rel=0',
     stackLabel: 'n8n · Google Docs · Gmail · WhatsApp API',
     overview:
       'Built for agencies, schools, property managers, and subscription businesses that spend too much time chasing late invoices and manually issuing receipts. The system checks balances live before every reminder and generates a branded PDF receipt the moment payment clears.',
@@ -353,7 +353,7 @@ export const n8nSystems: N8nSystem[] = [
       'Collects customer requirements by text or voice note, calculates accurate equipment and pricing using verified rules, sends complex jobs to your team, and delivers a ready-to-sign PDF quote.',
     cardImage: '/assets/projects/wf6/whatsapp.jpg',
     cardImageAlt: 'WhatsApp quoting conversation delivering an automated PDF proposal',
-    demoVideo: 'https://ik.imagekit.io/abbasyl123/videos%20optional%20/6.mp4',
+    demoVideo: 'https://www.youtube.com/embed/I8v5Qi9EOfw?rel=0',
     stackLabel: 'n8n · JavaScript · Google Docs · WhatsApp API',
     overview:
       'Built for businesses that create custom technical quotes (such as solar, HVAC, or construction). Instead of making prospects wait days for a manual quote, the system gathers their requirements in WhatsApp, computes exact equipment and pricing in code, and delivers a clean PDF proposal right in the chat.',

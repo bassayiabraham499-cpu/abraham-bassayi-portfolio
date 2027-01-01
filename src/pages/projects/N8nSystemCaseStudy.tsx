@@ -56,20 +56,14 @@ export default function N8nSystemCaseStudy({ slug }: Props) {
 
             {system.demoVideo && (
               <div className="case-study__hero-video-wrap">
-                <video
+                <iframe
                   className="case-study__hero-video"
-                  autoPlay
-                  muted
-                  loop
-                  controls
-                  playsInline
-                  preload="metadata"
-                  poster={system.cardImage}
-                  aria-label={`${system.title} demo video`}
-                >
-                  <source src={system.demoVideo} type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
+                  src={system.demoVideo}
+                  title={`${system.title} demo video`}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  loading="lazy"
+                />
               </div>
             )}
           </div>

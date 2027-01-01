@@ -43,23 +43,14 @@ export default function AdMindOS() {
             </div>
 
             <div className="case-study__hero-video-wrap">
-              <video
+              <iframe
                 className="case-study__hero-video"
-                autoPlay
-                muted
-                loop
-                controls
-                playsInline
-                preload="metadata"
-                poster="/assets/projects/admind-os/the-vault.png"
-                aria-label="AdMind OS product demo video"
-              >
-                <source
-                  src="https://ik.imagekit.io/abbasyl123/videos%20optional%20/ADMINDOS%201.mp4?updatedAt=1795784226247"
-                  type="video/mp4"
-                />
-                Your browser does not support the video tag.
-              </video>
+                src="https://www.youtube.com/embed/eCKQBJdDwwg?rel=0"
+                title="AdMind OS product demo video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+              />
             </div>
           </div>
         </div>

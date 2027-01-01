@@ -1765,7 +1765,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .case-study__hero-video {
   width: 100%;
+  aspect-ratio: 16 / 9;
   max-height: 440px;
+  border: none;
   border-radius: var(--radius-md);
   display: block;
   background-color: #090D16;

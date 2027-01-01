@@ -43,23 +43,14 @@ export default function RealEstateLead() {
             </div>
 
             <div className="case-study__hero-video-wrap">
-              <video
+              <iframe
                 className="case-study__hero-video"
-                autoPlay
-                muted
-                loop
-                controls
-                playsInline
-                preload="metadata"
-                poster="/assets/projects/real-estate/n8n-workflow.png"
-                aria-label="Real Estate Lead Response & AI Assistant demo video"
-              >
-                <source
-                  src="https://ik.imagekit.io/abbasyl123/videos%20optional%20/REAL%20ESTATE.mp4?updatedAt=1795783452151"
-                  type="video/mp4"
-                />
-                Your browser does not support the video tag.
-              </video>
+                src="https://www.youtube.com/embed/XX9awe_TWHo?rel=0"
+                title="Real Estate Lead Response & AI Assistant demo video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+              />
             </div>
           </div>
         </div>
